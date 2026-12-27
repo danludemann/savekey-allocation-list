@@ -1064,3 +1064,12 @@ allocations:
     pages:
       start: 0x180
       end: 0x1FF
+
+  - title: "Short Circuit"
+    developer: "Dan Ludemann"
+    platform: "Atari 7800"
+    kind: game
+    status: allocated
+    pages:
+      start: 0x07D
+      end: 0x07E
